@@ -2,7 +2,7 @@
 	<div id="bg">
 		<div :class="{ formMobile: isMobile, form: !isMobile }">
 			<h1>Short URL</h1>
-			<a :href="`/${props.name}`">https://嗨.台灣/{{ props.name }}</a>
+			<a :href="`/${props.name}`">https://abrams.one/{{ props.name }}</a>
 		</div>
 	</div>
 </template>
