@@ -84,8 +84,9 @@ onMounted(() => {
 	left: 0;
 }
 .form {
-	width: 30vw;
+	width: 35vw;
 	height: auto;
+	min-height: 50vh;
 	background-color: var(--sblue);
 	border-radius: 1rem;
 	display: flex;
@@ -135,8 +136,8 @@ h1 {
 	gap: 0.5rem;
 }
 .input {
-	width: calc(100% - 1.5rem);
-	height: 1.5rem;
+	width: 100%;
+	height: 2rem;
 	border-radius: 999px;
 	padding: 0.5rem;
 	padding-left: 1rem;

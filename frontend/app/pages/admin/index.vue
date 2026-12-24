@@ -116,9 +116,9 @@ onMounted(async () => {
 
 <style scoped>
 #bg {
-	width: 90vw;
+	width: 100vw;
 	height: auto;
-	min-height: 90vh;
+	min-height: 100vh;
 	padding-top: 5vh;
 	padding-bottom: 5vh;
 	padding-left: 5vw;
@@ -176,9 +176,9 @@ onMounted(async () => {
 	gap: 5px;
 }
 .urls {
-	width: calc(100% - 1rem);
+	width: 100%;
 	height: 1rem;
-	padding: 0.5rem;
+	padding: 1rem;
 	color: var(--sblack);
 	background-color: var(--swhite);
 	display: flex;
@@ -198,7 +198,7 @@ onMounted(async () => {
 .delete {
 	background-color: var(--sgold);
 	color: var(--sblack);
-	height: 100%;
+	height: 1rem;
 	width: 5%;
 	display: flex;
 	align-items: center;
@@ -207,13 +207,8 @@ onMounted(async () => {
 .realdetele {
 	background-color: red;
 	color: var(--swhite);
-	height: 100%;
-	width: 5%;
 	cursor: pointer;
 	font-size: 0.7rem;
-	display: flex;
-	align-items: center;
-	justify-content: center;
 }
 #title {
 	background-color: var(--sgold);

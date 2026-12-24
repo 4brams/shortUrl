@@ -13,6 +13,11 @@ services:
     volumes:
       - shorturlpgdata:/var/lib/postgresql/data
     restart: unless-stopped
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
 
   frontend:
     image: shorturl_frontend_deploy
@@ -34,7 +39,8 @@ services:
       SECRET_KEY: ${SECRET_KEY}
     restart: unless-stopped
     depends_on:
-      - db
+      db:
+        condition: service_healthy
 
   nginx:
     image: nginx:latest
@@ -45,9 +51,10 @@ services:
       - ./nginx/default.conf:/etc/nginx/conf.d/default.conf
     restart: unless-stopped
     depends_on:
-      - db
-      - frontend
-      - backend
+      frontend:
+        condition: service_started
+      backend:
+        condition: service_started
 
 volumes:
   shorturlpgdata:
