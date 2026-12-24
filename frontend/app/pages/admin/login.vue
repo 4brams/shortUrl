@@ -86,7 +86,6 @@ onMounted(() => {
 .form {
 	width: 35vw;
 	height: auto;
-	min-height: 50vh;
 	background-color: var(--sblue);
 	border-radius: 1rem;
 	display: flex;
